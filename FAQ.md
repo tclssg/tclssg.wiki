@@ -22,7 +22,7 @@ Why do you need it? In Tcl everything is an expression and lot of commands retur
     <html>
     <head>
 
-which is usually not what you want. To avoid this you can put `return` or `lindex ""` at the end of a macro so that it is replaced with an empty string instead.
+To avoid this you can put `return` or `lindex ""` at the end of a macro so that it is replaced with an empty string instead.
 ## How do I use a proc from `default-procs.tcl` in a page macro?
 Source `default-procs.tcl` in the macro. For example,
 
