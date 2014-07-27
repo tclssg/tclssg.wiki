@@ -30,3 +30,6 @@ Source `default-procs.tcl` in the macro. For example,
     interp-source default-procs.tcl
     format-link index.md 0
     %>
+
+## Can I put more than one blog post on a page? I want a separate page for each ten.
+No, but that's coming in a future release.
