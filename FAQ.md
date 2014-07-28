@@ -32,4 +32,4 @@ Source `default-procs.tcl` in the macro. For example,
     %>
 
 ## Can I put more than one blog post on a page? I want a separate page for each ten.
-Yes. You blog index page will automatically contain the latest posts.
+Yes. Your blog index page will automatically contain the latest posts.
