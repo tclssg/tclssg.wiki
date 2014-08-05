@@ -1,3 +1,5 @@
+106 small files test.
+
 ```
 $ time memusg ./ssg.tcl build ./benchmark/input
 [...]
@@ -14,4 +16,4 @@ memusg: peak=13164
 ```
 Above `memusg` is the script from https://gist.github.com/netj/526585.
 
-Hardware: Lenovo Thinkpad T400 with a Core 2 Duo CPU P8400 CPU, 4 GB RAM and an Intel 330 series SSD.
+Hardware: Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 series SSD.
