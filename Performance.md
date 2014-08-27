@@ -1,44 +1,54 @@
 # 500 small input files test
+Version tested: v0.14.1.
+
+## Using Markdown.pl (default)
+```
+$ time ./ssg.tcl build benchmark1/input
+./ssg.tcl build benchmark1/input  31.10s user 4.81s system 65% cpu 55.000 total
+./ssg.tcl build benchmark1/input  31.01s user 4.94s system 66% cpu 54.217 total
+./ssg.tcl build benchmark1/input  31.20s user 5.09s system 61% cpu 58.786 total
+$ memusg ./ssg.tcl build benchmark1/input
+memusg: peak=17080
+memusg: peak=17168
+memusg: peak=17144
+```
+## Using sundown
+```
+$ time ./ssg.tcl build benchmark1/input
+./ssg.tcl build benchmark1/input  9.94s user 1.88s system 49% cpu 23.771 total
+./ssg.tcl build benchmark1/input  9.88s user 2.01s system 47% cpu 25.210 total
+./ssg.tcl build benchmark1/input  9.95s user 1.89s system 53% cpu 22.314 total
+$ memusg ./ssg.tcl build benchmark1/input
+memusg: peak=10828
+memusg: peak=10808
+memusg: peak=10828
+```
+
+## General information
 
 ```
-$ time memusg ./ssg.tcl build benchmark1/input
-[...]
-memusg ./ssg.tcl build benchmark1/input  53.61s user 5.17s system 61% cpu 1:35.13 total
-memusg: peak=73720
-$ time memusg ./ssg.tcl build benchmark1/input
-[...]
-memusg ./ssg.tcl build benchmark1/input  53.74s user 5.21s system 62% cpu 1:34.12 total
-memusg: peak=73728
-$ time memusg ./ssg.tcl build benchmark1/input
-[...]
-memusg ./ssg.tcl build benchmark1/input  53.75s user 5.27s system 62% cpu 1:35.03 total
-memusg: peak=73824
 $ find benchmark1/input/pages -type f | wc -l
 500
 $ find benchmark1/output -type f -iname "*html" | wc -l
 650
 ```
-
-The command `memusg` above is a script from https://gist.github.com/netj/526585. The relative high memory usage is due to Tclssg preloading all input files.
-## Hardware
+The command `memusg` above is a script from https://gist.github.com/netj/526585.
+### Hardware
 Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 series SSD. The tasks were run in the background with the Firefox web browser open.
 
 # Improving performance
-Install [sundown](https://github.com/vmg/sundown) and in `proc configure` in the file `ssg.tcl` replace 
+Install [sundown](https://github.com/vmg/sundown) and in `proc configure` in the file `ssg.tcl` comment out
 
 ```Tcl
-set ::tclssg::config(markdownProcessor) [
-    concat perl [
-        file join $::tclssg::config(scriptLocation) \
-                external Markdown_1.0.1 Markdown.pl
-    ]
-]
+set ::tclssg::config(markdownProcessor) \
+        [concat perl \
+                [file join $::tclssg::config(scriptLocation) \
+                        external Markdown_1.0.1 Markdown.pl]]
+
 ```
 
-with
+and uncomment
 
 ```Tcl
 set ::tclssg::config(markdownProcessor) /usr/local/bin/sundown
 ```
-
-to reduce content preparation time approximately 6×.
