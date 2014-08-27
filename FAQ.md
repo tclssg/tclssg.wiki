@@ -9,4 +9,4 @@ Not yet.
 
 ## How do I generate a page with the ten latest blog posts?
 
-Your blog index will automatically contain the latest blog posts. The number of them to put on one blog index HTML page is customizable.
+Your blog index will automatically contain the latest blog posts. The exact number of them to put on one HTML page of the blog index is customizable.
