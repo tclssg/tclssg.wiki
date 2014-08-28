@@ -34,7 +34,7 @@ $ find benchmark1/output -type f -iname "*html" | wc -l
 ```
 The command `memusg` above is a script from https://gist.github.com/netj/526585.
 ### Hardware
-Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 series SSD. The tasks were run in the background with the Firefox web browser open.
+Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 series SSD running Fedora 20 (Linux kernel version 3.15.10-200.fc20.x86_64). The tasks were run in the background with the Firefox web browser open.
 
 # Improving performance
 Install [sundown](https://github.com/vmg/sundown) and in `proc configure` in the file `ssg.tcl` comment out
