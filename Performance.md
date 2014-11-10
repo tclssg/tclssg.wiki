@@ -1,27 +1,27 @@
 # 500 small input files test
-Version tested: v0.14.1.
+Version tested: v0.15.2
 
-## Using Markdown.pl (default)
+## Using the Caius Markdown package (default)
 ```
 $ time ./ssg.tcl build benchmark1/input
-./ssg.tcl build benchmark1/input  31.10s user 4.81s system 65% cpu 55.000 total
-./ssg.tcl build benchmark1/input  31.01s user 4.94s system 66% cpu 54.217 total
-./ssg.tcl build benchmark1/input  31.20s user 5.09s system 61% cpu 58.786 total
+./ssg.tcl build benchmark1/input  20.32s user 1.21s system 61% cpu 34.884 total
+./ssg.tcl build benchmark1/input  20.17s user 1.02s system 68% cpu 30.890 total
+./ssg.tcl build benchmark1/input  20.31s user 1.01s system 64% cpu 33.086 total
 $ memusg ./ssg.tcl build benchmark1/input
-memusg: peak=17080
-memusg: peak=17168
-memusg: peak=17144
+memusg: peak=38040
+memusg: peak=37716
+memusg: peak=37700
 ```
 ## Using sundown
 ```
 $ time ./ssg.tcl build benchmark1/input
-./ssg.tcl build benchmark1/input  9.94s user 1.88s system 49% cpu 23.771 total
-./ssg.tcl build benchmark1/input  9.88s user 2.01s system 47% cpu 25.210 total
-./ssg.tcl build benchmark1/input  9.95s user 1.89s system 53% cpu 22.314 total
+./ssg.tcl build benchmark1/input  15.34s user 3.25s system 55% cpu 33.752 total
+./ssg.tcl build benchmark1/input  15.39s user 3.19s system 58% cpu 31.674 total
+./ssg.tcl build benchmark1/input  15.54s user 3.18s system 60% cpu 31.128 total
 $ memusg ./ssg.tcl build benchmark1/input
-memusg: peak=10828
-memusg: peak=10808
-memusg: peak=10828
+memusg: peak=37736
+memusg: peak=37704
+memusg: peak=37656
 ```
 
 ## General information
@@ -35,20 +35,3 @@ $ find benchmark1/output -type f -iname "*html" | wc -l
 The command `memusg` above is a script from https://gist.github.com/netj/526585.
 ### Hardware
 Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 series SSD running Fedora 20 (Linux kernel version 3.15.10-200.fc20.x86_64). The tasks were run in the background with the Firefox web browser open.
-
-# Improving performance
-Install [sundown](https://github.com/vmg/sundown) and in `proc configure` in the file `ssg.tcl` comment out
-
-```Tcl
-set ::tclssg::config(markdownProcessor) \
-        [concat perl \
-                [file join $::tclssg::config(scriptLocation) \
-                        external Markdown_1.0.1 Markdown.pl]]
-
-```
-
-and uncomment
-
-```Tcl
-set ::tclssg::config(markdownProcessor) /usr/local/bin/sundown
-```
