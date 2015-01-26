@@ -1,10 +1,10 @@
 # User's guide
 
-* [Getting started](https://github.com/tclssg/tclssg#getting-started)
+* [Getting started](https://github.com/tclssg/tclssg#getting-started) (README)
 * [[Glossary]]
 * [[Usage]]
 * [[Directory layout]]
-* [[Markup]]
+* [Markup](https://github.com/tclssg/tclssg#markup) (README)
 * [[Templating]]
 * [[Page settings]]
 * [[Website settings]]
