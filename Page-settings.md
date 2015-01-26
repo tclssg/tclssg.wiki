@@ -1,0 +1,64 @@
+Page settings are specified using page settings. Each page setting alters a parameter for just the page it is set on. Page settings are set at in the front matter (immediately at the top of a page source file) using Tcl dict syntax. Example:
+
+    {
+        variableNameOne short_value
+        variableNameTwo {A variable value with spaces.}
+    }
+    Lorem ipsum... (The rest of the page content follows.)
+
+Values can be quoted with braces (`{value}`) or double quotes (`"value"`). If you want to set a page variable for more than one page at once look at the website setting `pageSettings` in the next section.
+
+The following settings have an effect for **any page** they are set on.
+
+### Basic page information
+
+| Setting name | Example value(s) | Description |
+|---------------|------------------|-------------|
+| title | `{Some title}` | The title of the individual page. By default it goes in the `<title>` tag and the article header at the top of the page. It is also used as the text for sidebar links to the page. |
+| date | `2014`, `2014/06/23`, `2014-06-23`, `2014-06-23 14:35`, `2014-06-23 14:35:01` | Blog posts are sorted on the `date` field. The date must be in an [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)-like format of year-month-day-hour-minute-second. Dashes, spaces, colons, slashes, dots and `T` are all treated the same for sorting, so `2014-06-23T14:35:01` is equivalent to `2014 06 23 14 35 01`. |
+| `modified` or `modifiedDate` | same as `date` | Used to indicate when the content was last changed since the date in the `date` setting. Not used for sorting. |
+| author | `McPerson` | The name of the author or the person responsible for the page. Will be displayed under the title. |
+| description | `{This is the main page of my website.}` | The content of the `<meta name="description">` tag. You should **not** set this one to the same value for multiple pages; see Matt Cutts [on the matter](https://www.youtube.com/watch?v=W4gr88oHb-k). |
+| `blog` or `blogPost` | 0/1 | If this is set to 1 the page will be a blog post. It will show in the blog post list. |
+
+### Output document
+
+| Setting name | Example value(s) | Description |
+|---------------|------------------|-------------|
+| navbarBrand | `{}` | Replaces the `websiteTitle` in Bootstrap `.navbar-brand` link if not empty. Understands `$rootDirPath`. |
+| navbarItems | `{ Home $indexLink Blog $blogIndexLink Contact {$rootDirPath/contact.html}`  |  The list of items to display in the navbar at the top of the page. The format of the list is `{LinkText LinkHref LinkText LinkHref...}` where LinkHref is treated like an expression inside the template. |
+| locale | `en_US` | The page's language. The value of `locale` is used to internationalize small bits of text like "page #5" used in templates. Translations of each message to a given locale can be defined by copying the file `skeleton/templates/messages.tcl` to `templates/messages.tcl` in your `inputDir` and adding the translations there. |
+| favicon | `favicon.ico` | [Favicon](https://en.wikipedia.org/wiki/Favicon) filename and path relative to `outputDir`. |
+| headExtra | `{<link rel="stylesheet" href="./page-specific.css">}` | HTML to append to `<head>`. |
+| bodyExtra | `{<script>[...]</script>">}` | HTML to append to `<body>`. |
+| articleExtra | `{}` | HTML to append to `<article>`. |
+| pagePrelude | `{<% interp-source img.tcl %>}` | The content (normally macros) to prepend to each page's content before the macro expansion stage if macro expansion is enabled. This is not very useful in the pages themselves and is intended to be set in `pageVariables` or `blogPostVariables`. Example use would be to include `img.tcl` on all pages. Only use this setting if you know what you are doing. |
+
+### Hiding elements
+
+| Setting name | Example value(s) | Description |
+|---------------|------------------|-------------|
+| draft | 0/1 | Do not process the page. Useful for keeping drafts in the same directory as published pages. |
+| hideUserComments | 0/1 | Do not display comments on this current page. |
+| hideTitle | 0/1 | Do not put the value of `title` in the `<title>` tag and do not display it at the top of the page. The page title will then only be used for sidebar links to the page. |
+| hideArticleTitle | 0/1 | Do not display the value of `title` at the top of the page. |
+| hideDate | 0/1 | Do not show the page date or the last modification date. |
+| hideModifiedDate | 0/1 | Do not show the last modification date. |
+| hideAuthor | 0/1 | Do not show the page author. |
+| hideFromCollections | 0/1 | Do not list the page or the blog post in the sitemap. Do not include the content of the blog post in article collections, namely the tag pages and the blog index, as well as sidebar links. |
+| sidebarNote | `{<h3>About</h3> This is my blog.}` | The content of the sidebar note in HTML. The note is displayed in a box to the right of the content. On blog posts its content is placed above the sidebar links and the tag cloud. |
+| hideSidebarNote | 0/1 | Don't show the sidebar note on the present page. |
+| hideFooter | 0/1 | Disable the "Powered by" footer. The copyright notice, if enabled, is still displayed. |
+
+These settings only affect **blog posts**:
+
+| Setting name | Example value(s) | Description |
+|---------------|------------------|-------------|
+| tags | `{tag1 tag2 {tag three with multiple words} {tag four} tag-five}` | Blog post tags for categorization. Each tag will link to its respective tag page. |
+| moreText | `{(<a href="$link">read on</a>)}` | What appears at the end of the teaser (the content before `<!-- more -->`) on the blog index page; `$link` in `moreText` is replaced with a link to the full blog post. moreText is set to `(...)` (without a link to the page) by default. |
+| hideFromSidebarLinks | 0/1 | Unlists the post from other posts' sidebar links. Useful for post drafts you may want to share with others through a direct link but don't want any reader of your blog to see otherwise. |
+| hideSidebarLinks | 0/1 | Don't show the list of other blog posts with links to them in the sidebar on the present page. |
+| hidePostTags | 0/1 | Don't show whatever tags the present blog post has. |
+| hideSidebarTagCloud | 0/1 | Don't show the list of all tags with links to the appropriate tag pages. |
+
+All 0/1 settings default to `0`.
