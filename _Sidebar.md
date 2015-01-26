@@ -1,5 +1,6 @@
 # User's guide
 
+* [[Installation]]
 * [[Glossary]]
 * [[Usage]]
 * [[Directory layout]]
