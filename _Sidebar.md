@@ -1,6 +1,6 @@
 # User's guide
 
-* [[Installation]]
+* [Getting started](https://github.com/tclssg/tclssg#getting-started)
 * [[Glossary]]
 * [[Usage]]
 * [[Directory layout]]
