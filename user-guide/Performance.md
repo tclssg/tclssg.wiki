@@ -1,5 +1,5 @@
 # 500 small input files test
-Version tested: v0.15.2
+Tclssg version tested: v0.15.2
 
 ## Using the Caius Markdown package (default)
 ```
@@ -25,6 +25,8 @@ memusg: peak=37656
 ```
 
 ## General information
+
+The data used above can be found at https://github.com/tclssg/benchmark-data.
 
 ```
 $ find benchmark1/input/pages -type f | wc -l
