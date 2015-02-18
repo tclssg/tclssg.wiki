@@ -1,0 +1,1 @@
+Experiment self-contained binaries ([Starpacks](http://wiki.tcl.tk/3663) in Tcl terminology) of Tclssg for Linux, Windows and OS X can be found [here](https://github.com/tclssg/packer/releases/). They are likely out of date.
