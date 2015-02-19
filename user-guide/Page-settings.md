@@ -25,6 +25,8 @@ The following settings have an effect for **any page** they are set on.
 
 | Setting name | Example value(s) | Description |
 |---------------|------------------|-------------|
+| bootstrapTheme | `$rootDirPath/css/bootstrap-theme.min.css` | The path to the main Bootstrap theme to use. Understands `$rootDirPath`. |
+| customCss | `$rootDirPath/css/tclssg.css`, `{$rootDirPath/space station/default.css}`, `$rootDirPath/css/tclssg.css {http://example.com/another.css}` | A list of one of more CSS files to include. Items with spaces must be enclosed in `{}` even if the list just one item long. Each item understands `$rootDirPath`. |
 | navbarBrand | `{}` | Replaces the `websiteTitle` in Bootstrap `.navbar-brand` link if not empty. Understands `$rootDirPath`. |
 | navbarItems | `{ Home $indexLink Blog $blogIndexLink Contact {$rootDirPath/contact.html}`  |  The list of items to display in the navbar at the top of the page. The format of the list is `{LinkText LinkHref LinkText LinkHref...}` where LinkHref is treated like an expression inside the template. |
 | locale | `en_US` | The page's language. The value of `locale` is used to internationalize small bits of text like "page #5" used in templates. Translations of each message to a given locale can be defined by copying the file `skeleton/templates/messages.tcl` to `templates/messages.tcl` in your `inputDir` and adding the translations there. |
