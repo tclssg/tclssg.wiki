@@ -13,7 +13,7 @@ Your blog index will automatically contain the latest blog posts. The exact numb
 
 ## How do I change the CSS on just some of the pages?
 
-Use either the `customCss` or `headExtra` [[page setting|page settings]] in the page file. For example,
+The recommended way to do one-off CSS changes is through the `headExtra` [[page setting|page settings]] in the page file's frontmatter. For example,
 
 ```Markdown
 {
