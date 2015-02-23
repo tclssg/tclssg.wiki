@@ -13,7 +13,7 @@ Your blog index will automatically contain the latest blog posts. The exact numb
 
 ## How do I change the CSS on just some of the pages?
 
-Use the [page setting](https://github.com/tclssg/tclssg/wiki/Page-settings) `headExtra` in the page file. For example,
+Use either the `customCss` or `headExtra` [page setting](https://github.com/tclssg/tclssg/wiki/Page-settings) in the page file. For example,
 
 ```Markdown
 {
