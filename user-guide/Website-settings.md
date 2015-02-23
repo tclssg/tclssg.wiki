@@ -73,11 +73,11 @@ FTP deployment settings: the hostname and port of the server to upload the stati
 | Setting name | Example value(s) | Description |
 |---------------|------------------|-------------|
 | enable | 0/1 | Generate a [RSS feed](https://en.wikipedia.org/wiki/RSS) for the static website. This will create the file `rss.xml` (of `rssFeedFilename`) in `outputDir` with the posts as the first HTML file of the index page. |
-| feedFilename | `rss.xml` | |
+| feedFilename | `rss.xml` | Filename of the main RSS feed file. |
 | feedDescription | `{This is my blog's RSS feed. New posts every week.}` | The `<description>` tag content in the RSS feed. |
-| tagFeeds | 0/1 | |
-| rssArticleTemplateFilename | `rss-article.txml` | |
-| rssDocumentTemplateFilename | `rss-feed.txml` | |
+| tagFeeds | 0/1 | In addition to the main feed generate a separate RSS feed for each tag. |
+| articleTemplateFilename | `rss-article.txml` | |
+| documentTemplateFilename | `rss-feed.txml` | |
 
 ## pageSettings
 
