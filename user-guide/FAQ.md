@@ -13,7 +13,7 @@ Your blog index will automatically contain the latest blog posts. The exact numb
 
 ## How do I change the CSS on just some of the pages?
 
-Use either the `customCss` or `headExtra` [page setting](https://github.com/tclssg/tclssg/wiki/Page-settings) in the page file. For example,
+Use either the `customCss` or `headExtra` [[page setting|page settings]] in the page file. For example,
 
 ```Markdown
 {
@@ -26,3 +26,10 @@ Use either the `customCss` or `headExtra` [page setting](https://github.com/tcls
 }
 This is a short page.
 ```
+## How do I add a logo to the top menu of my website?
+
+Use the [[page setting|page settings]] `navbarBrand`.
+
+## How do I customize the look of Tclssg?
+
+The intended way to customize the look of Tclssg's default website template is through Bootstrap themes. Get a Bootstrap theme that is to your liking and then change the [[page settings]] `bootstrapTheme` (for the theme's main CSS file) and/or `customCss` (for any additional CSS files) to apply it in accordance with the theme's README.
