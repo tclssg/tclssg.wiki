@@ -1,0 +1,1 @@
+Generating a graph of relative links is, erm, relatively expensive (N<sup>2</sup> for N pages). Since relative link paths are the same for files in the same directory Tclssg relies on caching to not have to do rerender layout elements that contain a large number the links.
