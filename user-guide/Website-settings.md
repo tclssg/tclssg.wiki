@@ -28,6 +28,7 @@ Those are the settings that take a single value.
 | expandMacrosInPages | 0/1 | Whether template macros are allowed in pages. If set to `0` macro code in a page will be treated as Markdown text just like the rest of the page. |
 | copyright | `{Copyright © $year You. See our <a href="$rootDirPath/privacy.html">privacy policy</a>.}` | A copyright line to display in the footer. HTML is allowed on the copyright notice and the following settings are recognized and substituted: `$rootDirPath` for the relative path to the website root and `$year` for the current year. |
 | timezone | `:UTC`, `{}` | The time zone that applies to the dates on blog pages. Leave empty to use your computer's the local time zone. |
+| prettyUrls | 0/1 | Generate URLs like http://example.com/blog/post-1/ and http://example.com/blog/tags/foo/ instead of http://example.com/blog/post-1.html and http://example.com/blog/tags/foo.html respectively. Warning: right now due to how Tclssg handles the [[caching]] of relative URLs enabling this setting will negatively affect your performance. Do not enable this setting on websites with more than a couple hundred pages. |
 
 # Settings with subsettings
 
