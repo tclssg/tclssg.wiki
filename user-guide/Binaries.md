@@ -2,7 +2,7 @@ Experiment self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tc
 
 # Linux version
 
-While not a static binary the Starpack version of Tclssg for Linux should run on any distribution for the corresponding CPU architecture (i386 or x86_64) shipping glibc 2.3.2 or newer. It has been tested on Debian 6 (i386), Debian 7 (i386), Fedora 21 (x86_64) as well as [Damn Small Linux 0.6](http://i.imgur.com/vzxCFIi.png) (i386) from the year 2004.
+While not a static binary the Starpack version of Tclssg for Linux should run on any distribution for the corresponding CPU architecture (i386 or x86_64) shipping glibc 2.3.2 or newer. It has been tested on Debian 6 (i386), Debian 7 (i386), Fedora 21 (x86_64) as well as [Damn Small Linux 0.6](common/tclssg-dsl-0.6.png) (i386) from the year 2004.
 
 ```
 $ ldd ./tclssg-667a895c2b-tclkit-8.6.3-rhel5-ix86
