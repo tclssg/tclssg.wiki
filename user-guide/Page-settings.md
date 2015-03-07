@@ -50,7 +50,7 @@ The following settings have an effect for **any page** they are set on.
 | hideDate | 0/1 | Do not show the page date or the last modification date. |
 | hideModifiedDate | 0/1 | Do not show the last modification date. |
 | hideAuthor | 0/1 | Do not show the page author. |
-| hideFromCollections | 0/1 | Do not list the page or the blog post in the sitemap. Do not include the content of the blog post in article collections, namely the tag pages and the blog index, as well as sidebar links. |
+| `hideFromCollections` or simply `hide` | 0/1 | Do not list the page or the blog post in the sitemap. Do not include the content of the blog post in article collections, namely the tag pages and the blog index, as well as sidebar links. |
 | hideSidebarNote | 0/1 | Don't show the sidebar note on the present page. |
 | hideFooter | 0/1 | Disable the "Powered by" footer. The copyright notice, if enabled, is still displayed. |
 
