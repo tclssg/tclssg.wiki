@@ -37,7 +37,7 @@ The following settings have an effect for **any page** they are set on.
 | headExtra | `{<link rel="stylesheet" href="./page-specific.css">}` | HTML to append to `<head>`. |
 | bodyExtra | `{<script>[...]</script>">}` | HTML to append to `<body>`. |
 | articleExtra | `{}` | HTML to append to `<article>`. |
-| pagePrelude | `{<% interp-source img.tcl %>}` | The content (normally macros) to prepend to each page's content before the macro expansion stage if macro expansion is enabled. This is not very useful in the pages themselves and is intended to be set in `pageVariables` or `blogPostVariables`. Example use would be to include `img.tcl` on all pages. Only use this setting if you know what you are doing. |
+| pagePrelude | `{<% interp-source img.tcl %>}` | The content (normally macros) to prepend to each page's content before the macro expansion stage if macro expansion is enabled. This is not very useful in the pages themselves and is intended to be set in `pageSettings` or `blogPostSettings` in `website.conf`. Example use would be to include `img.tcl` on all pages. Only use this setting if you know what you are doing. |
 
 ### Hiding elements
 
