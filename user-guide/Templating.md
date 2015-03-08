@@ -67,3 +67,5 @@ You can also use
     <%! img http://example.com/image.png "Alt text" %>
 
 to make images sourced from anywhere responsive.
+
+See [[Macros]] for more example of what you can do with macros in pages.
