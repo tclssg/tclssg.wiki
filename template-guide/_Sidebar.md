@@ -2,3 +2,4 @@
 
 * [[How Tclssg processes content]]
 * [[Caching]]
+* [[How to customize a template]]
