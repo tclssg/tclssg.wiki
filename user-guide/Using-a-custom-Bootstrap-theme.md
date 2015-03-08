@@ -20,4 +20,8 @@ Note that the following steps apply to themes that do not require you to change 
     bootstrapTheme {$rootDirPath/theme/darkly.min.css}
     customCss {}
 
-5\. Build the website with `./ssg.tcl build` to see if your theme works.
+5\. Build the website with `./ssg.tcl build` to see that your theme works.
+
+The result should look like this:
+
+![Tclssg with the Darkly theme](common/darkly-theme.png)
