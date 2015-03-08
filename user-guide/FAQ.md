@@ -37,3 +37,8 @@ The intended way to customize the look of Tclssg's default website template is t
 ## Tclssg takes a long time to build my website. What do I do?
 
 See the page [[Performance]].
+
+## How do I use a custom Bootstrap theme?
+
+See [[Using a custom Bootstrap theme]].
+
