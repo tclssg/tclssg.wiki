@@ -25,7 +25,7 @@ The following settings have an effect for **any page** they are set on.
 
 | Setting name | Example value(s) | Description |
 |---------------|------------------|-------------|
-| bootstrapTheme | `$rootDirPath/css/bootstrap-theme.min.css` | The path to the main Bootstrap theme to use. Understands `$rootDirPath`. |
+| bootstrapTheme | `$rootDirPath/css/bootstrap-theme.min.css` | The path to the main Bootstrap theme to use. Understands `$rootDirPath`. See also: [[Using a custom Bootstrap theme]]. |
 | customCss | `$rootDirPath/css/tclssg.css`, `{$rootDirPath/space station/default.css}`, `$rootDirPath/css/tclssg.css {http://example.com/another.css}` | A list of zero or more CSS files to include. Items with spaces must be enclosed in `{}` even if the list just one item long. Each item understands `$rootDirPath`. |
 | gridClassPrefix | `col-md-` | See Bootstrap [grid options](http://getbootstrap.com/css/#grid-options). Can be `col-xs-`, `col-sm-`, `col-md-` (the default) or `col-lg-`. |
 | contentColumns | 8 | How many out of Bootstrap's twelve columns are given to the main content (page or blog post text) when the sidebar is displayed side by side with it. Defaults to 8. |
