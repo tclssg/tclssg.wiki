@@ -85,7 +85,7 @@ FTP deployment settings: the hostname and port of the server to upload the stati
 
 Example: `{ title {Untitled page} }`.
 
-The default values for [[page settings]]. If a page (either a regular page or a blog post) does npt set a page settings Tclssg will look for that setting's value in `pageSettings` before falling back on a built-in default. If it does set some settings then its value overrides the one in `pageVariables`.
+The default values for [[page settings]]. If a page (either a regular page or a blog post) does not set a page settings Tclssg will look for that setting's value in `pageSettings` before falling back on a built-in default. If it does set some settings then its value overrides the one in `pageVariables`.
 
 ## sitemap
 
