@@ -29,6 +29,7 @@ The following settings have an effect for **any page** they are set on.
 | customCss | `$rootDirPath/css/tclssg.css`, `{$rootDirPath/space station/default.css}`, `$rootDirPath/css/tclssg.css {http://example.com/another.css}` | A list of zero or more CSS files to include. Items with spaces must be enclosed in `{}` even if the list just one item long. Each item understands `$rootDirPath`. |
 | gridClassPrefix | `col-md-` | See Bootstrap [grid options](http://getbootstrap.com/css/#grid-options). Can be `col-xs-`, `col-sm-`, `col-md-` (the default) or `col-lg-`. |
 | contentColumns | 8 | How many out of Bootstrap's twelve columns are given to the main content (page or blog post text) when the sidebar is displayed side by side with it. Defaults to 8. |
+| sidebarPosition | `left`, `right` | On which side of the content to place the sidebar. |
 | navbarBrand | `{}` | Replaces the `websiteTitle` in Bootstrap `.navbar-brand` link if not empty. Understands `$rootDirPath`. |
 | navbarItems | `{ Home $indexLink Blog $blogIndexLink Contact {$rootDirPath/contact.html}`  |  The list of items to display in the navbar at the top of the page. The format of the list is `{LinkText LinkHref LinkText LinkHref...}` where LinkHref is treated like an expression inside the template. |
 | sidebarNote | `{<h3>About</h3> This is my blog.}` | The content of the sidebar note in HTML. The note is displayed in a box to the right of the content. On blog posts its content is placed above the sidebar links and the tag cloud. |
