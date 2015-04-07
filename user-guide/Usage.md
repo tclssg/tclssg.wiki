@@ -20,4 +20,5 @@ Possible commands are
 * `deploy-copy` — copy files to the destination set in the configuration file (`website.conf`). This can be used if your build machine is your web server or if you have the server's documents directory mounted as a local path.
 * `deploy-custom` — execute a custom deploy command.
 * `deploy-ftp` — deploy files to the FTP server according to the FTP settings in the configuration file.
-* `open` — open the index page in the default browser.
+* `serve` — start a local web server serving outputDir on port 8080.
+* `open` — open the index page in the default browser over *file://*.
