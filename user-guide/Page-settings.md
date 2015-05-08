@@ -35,9 +35,9 @@ The following settings have an effect for **any page** they are set on.
 | sidebarNote | `{<h3>About</h3> This is my blog.}` | The content of the sidebar note in HTML. The note is displayed in a box to the right of the content. On blog posts its content is placed above the sidebar links and the tag cloud. |
 | locale | `en_US` | The page's language. The value of `locale` is used to internationalize small bits of text like "page #5" used in templates. Translations of each message to a given locale can be defined by copying the file `skeleton/templates/messages.tcl` to `templates/messages.tcl` in your `inputDir` and adding the translations there. |
 | favicon | `favicon.ico` | [Favicon](https://en.wikipedia.org/wiki/Favicon) filename and path relative to `outputDir`. |
-| headExtra | `{<link rel="stylesheet" href="./page-specific.css">}` | HTML to append to `<head>`. |
-| bodyExtra | `{<script>[...]</script>">}` | HTML to append to `<body>`. |
-| articleExtra | `{}` | HTML to append to `<article>`. |
+| head | `{ top {} bottom {<link rel="stylesheet" href="./page-specific.css">} }` | The HTML to prepend/append to `<head>`. |
+| body | `{ top {<script>[...]</script>">} bottom {} }` | The HTML to prepend/append to `<body>`. |
+| articleExtra | `{ top {} bottom {} }` | The HTML to prepend/append to `<article>`. |
 | pagePrelude | `{<% interp-source img.tcl %>}` | The content (normally macros) to prepend to each page's content before the macro expansion stage if macro expansion is enabled. This is not very useful in the pages themselves and is intended to be set in `pageSettings` or `blogPostSettings` in `website.conf`. Example use would be to include `img.tcl` on all pages. Only use this setting if you know what you are doing. |
 
 ### Hiding elements
