@@ -16,7 +16,7 @@ Everything available in a `::safe` interpreter by default plus the following:
 | ::json::json2dict | ::json::json2dict |
 | source | source (only from a template directory) | 
 
-# Tcl commands
+# Tclssg-specific commands
 
 | API proc | Tclssg internal command | Description |
 |----------|-------------------------|-------------|
