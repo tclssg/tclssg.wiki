@@ -37,7 +37,7 @@ The following settings have an effect for **any page** they are set on.
 | favicon | `favicon.ico` | [Favicon](https://en.wikipedia.org/wiki/Favicon) filename and path relative to `outputDir`. |
 | head | `{ top {} bottom {<link rel="stylesheet" href="./page-specific.css">} }` | The HTML to prepend/append to `<head>`. |
 | body | `{ top {<script>[...]</script>">} bottom {} }` | The HTML to prepend/append to `<body>`. |
-| articleExtra | `{ top {} bottom {} }` | The HTML to prepend/append to `<article>`. |
+| article | `{ top {} bottom {} }` | The HTML to prepend/append to `<article>`. |
 | pagePrelude | `{<% interp-source img.tcl %>}` | The content (normally macros) to prepend to each page's content before the macro expansion stage if macro expansion is enabled. This is not very useful in the pages themselves and is intended to be set in `pageSettings` or `blogPostSettings` in `website.conf`. Example use would be to include `img.tcl` on all pages. Only use this setting if you know what you are doing. |
 
 ### Hiding elements
