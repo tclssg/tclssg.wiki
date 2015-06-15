@@ -15,8 +15,7 @@ Those are the settings that take a single value.
 | url | `{http://example.com/}` | The base URL of your static website. It is used for sitemap generation and absolute links such as those in the RSS feed or canonical URLs. The trailing slash is mandatory. |
 | outputDir | `../output`, `/var/www/` | The destination directory under which HTML output is produced if no `outputDir` is given in the command line arguments. Relative paths are interpreted as relative to `inputDir`, so, for example, if `outputDir` is set to `../output` and you run Tclssg with the command line arguments `build myproject/input` the effective output directory will be `myproject/output`. |
 | debugDir | `website/debug` | Where to save the intermediate results of content processing when the `build` command (see [[Usage]]) is run with the option `--debug`. |
-| articleTemplateFilename | `article.thtml` | Sets the file name of the desired article template file, which determines what goes between the `<article>...</article>` tags for each page. If no value for this setting is specified then the value `article.thtml` is used. Tclssg looks for the article template file in `inputDir/templates` first then in the `templates` subdirectory of the project skeleton.  |
-| documentTemplateFilename | `article.thtml` | Sets the file name of the desired document template file, which determines the HTML document structure of the output (expect for what goes between the `<article>...</article>` tags). If no value for this setting is specified then the value `bootstrap.thtml` is used. Tclssg looks for the page template file in `inputDir/templates` first then in the `templates` subdirectory of the project skeleton. |
+| `template` | `{ article article.thtml document bootstrap.thtml }` | Sets the file name of the desired article/document template file. The article template file determines what goes between the `<article>...</article>` tags for each page. If no value for this setting is specified then the value `article.thtml` is used. The document template file determines the HTML document structure of the output (expect for what goes between the `<article>...</article>` tags). If no value for this setting is specified then `bootstrap.thtml` is used.  Tclssg looks for these template files in `inputDir/templates` first then in the `templates` subdirectory of the project skeleton.  |
 | charset | `utf-8` | The pages' character set. |
 | indexPage | `{index.md}` | The index page. |
 | blogIndexPage | `{blog/index.md}` | The page that will contain your blog posts in a chronological order. If your blog index is `blog/index.md` the processed content of `blog/index.md` is prepended to each HTML page of the output and its settings will be used for the page settings. |
@@ -78,8 +77,7 @@ FTP deployment settings: the hostname and port of the server to upload the stati
 | feedFilename | `rss.xml` | Filename of the main RSS feed file. |
 | feedDescription | `{This is my blog's RSS feed. New posts every week.}` | The `<description>` tag content in the RSS feed. |
 | tagFeeds | 0/1 | In addition to the main feed generate a separate RSS feed for each tag. |
-| articleTemplateFilename | `rss-article.txml` | |
-| documentTemplateFilename | `rss-feed.txml` | |
+| template | `{ article rss-article.txml document rss-feed.txml }` | |
 
 ## pageSettings
 
