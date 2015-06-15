@@ -6,7 +6,6 @@ Everything available in a `::safe` interpreter by default plus the following:
 |----------|-----------------------|-------------|
 | puts | puts | Write to stdout. |
 | ::textutil::indent | ::textutil::indent |
-| get-output-file | ::tclssg::pages::get-output-file | 
 | mc | ::msgcat::mc |
 | mcset | ::msgcat::mcset |
 | mclocale | ::msgcat::mclocale |
@@ -33,6 +32,7 @@ Everything available in a `::safe` interpreter by default plus the following:
 | get-page-link | ::tclssg::pages::get-link |
 | get-page-tags | ::tclssg::pages::get-tags |
 | get-tag-page | ::tclssg::pages::get-tag-page |
+| get-output-file | ::tclssg::pages::get-output-file | 
 | parse-template | ::tclssg::templating::parse |
 | read-data-file | ::tclssg::read-data-file |
 | read-template-file | ::tclssg::read-template-file-literal $inputDir |
