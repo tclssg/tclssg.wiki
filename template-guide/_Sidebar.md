@@ -2,4 +2,5 @@
 
 * [[How Tclssg processes content]]
 * [[Caching]]
-* [[How to customize a template]]
+* [[How to customize an existing template]]
+* [[Template API]]
