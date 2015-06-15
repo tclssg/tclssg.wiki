@@ -16,7 +16,7 @@ The following settings have an effect for **any page** they are set on.
 |---------------|------------------|-------------|
 | title | `{Some title}` | The title of the individual page. By default it goes in the `<title>` tag and the article header at the top of the page. It is also used as the text for sidebar links to the page. |
 | date | `2014`, `2014/06/23`, `2014-06-23`, `2014-06-23 14:35`, `2014-06-23 14:35:01` | Blog posts are sorted on the `date` field. The date must be in an [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)-like format of year-month-day-hour-minute-second. Dashes, spaces, colons, slashes, dots and `T` are all treated the same for sorting, so `2014-06-23T14:35:01` is equivalent to `2014 06 23 14 35 01`. |
-| `modified` or `modifiedDate` | same as `date` | Used to indicate when the content was last changed since the date in the `date` setting. Not used for sorting. |
+| `updated` or `modified` or `modifiedDate` | same as `date` | Used to indicate when the content was last changed since the date in the `date` setting. Not used for sorting. |
 | author | `McPerson` | The name of the author or the person responsible for the page. Will be displayed under the title. |
 | description | `{This is the main page of my website.}` | The content of the `<meta name="description">` tag. You should **not** set this one to the same value for multiple pages; see Matt Cutts [on the matter](https://www.youtube.com/watch?v=W4gr88oHb-k). |
 | `blog` or `blogPost` | 0/1 | If this is set to 1 the page will be a blog post. It will show in the blog post list. |
