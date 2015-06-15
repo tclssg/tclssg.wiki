@@ -35,9 +35,9 @@ Everything available in a `::safe` interpreter by default plus the following:
 | get-tag-page | ::tclssg::pages::get-tag-page |
 | parse-template | ::tclssg::templating::parse |
 | read-data-file | ::tclssg::read-data-file |
-| get-rss-file | Get the RSS feed that corresponds to the current blog page.  |
 | read-template-file | ::tclssg::read-template-file-literal $inputDir |
 | resolve-template-file-path | ::tclssg::resolve-template-file-path $inputDir |
+| get-rss-file | | Get the RSS feed that corresponds to the current blog page.  |
 | interp-source | | Source template file. |
 | include | | Evaluate a template file the current template's interpreter and return the result. |
 
