@@ -6,7 +6,7 @@ Page settings are specified using page settings. Each page setting alters a para
     }
     Lorem ipsum... (The rest of the page content follows.)
 
-Values can be quoted with braces (`{value}`) or double quotes (`"value"`). If you want to set a page variable for more than one page at once look at the website setting `pageSettings` in the next section.
+Values can be quoted with braces (`{value}`) or double quotes (`"value"`). To set a page variable **for more than one page** at once use the [[website settings]] `pageSettings` and `blogPostSettings`.
 
 The following settings have an effect for **any page** they are set on.
 
