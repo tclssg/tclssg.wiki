@@ -42,4 +42,4 @@ Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 seri
 
 ### Starpacks
 
-[[Starpack versions|Binaries]] of Tclssg perform worse.
+[[Starpack versions|Binaries]] of Tclssg perform worse due to having to repeatedly access template files in the Starpack.
