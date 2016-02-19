@@ -1,4 +1,4 @@
-Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) of Tclssg's releases are available for Linux (x86 and x86-64), Windows and OS X. They can be found on the [releases](https://github.com/tclssg/tclssg/releases) page. 
+Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) of Tclssg's releases are available for Linux (x86 and x86-64), Windows and OS X. They can be found on the [releases](https://github.com/tclssg/tclssg/releases) page. See the [[note|Benchmarks#starpacks]] on performance.
 
 # Linux version
 
