@@ -2,7 +2,7 @@
 
 Tclssg version tested: 1.0.0b (commit 152e9e54b2)
 
-## Using the Caius Markdown package (default)
+## Using the Caius Markdown package
 ```
 $ time ./ssg.tcl build benchmark1/input
 28.27user 1.17system 0:29.97elapsed 98%CPU
@@ -13,7 +13,7 @@ memusg: peak=45432
 memusg: peak=45380
 memusg: peak=45380
 ```
-## Using sundown
+## Using sundown (deprecated)
 ```
 $ time ./ssg.tcl build benchmark1/input
 22.98user 3.65system 0:30.77elapsed 86%CPU
@@ -40,3 +40,6 @@ The command `memusg` is a script from https://gist.github.com/netj/526585.
 ### Hardware
 Lenovo Thinkpad T400 with a Core 2 Duo P8400 CPU, 4 GB RAM and an Intel 330 series SSD running Fedora 21 (Linux kernel version 3.18.5-201.fc21.x86_64). The tasks were run with the Firefox web browser open in the background.
 
+### Starpacks
+
+[[Starpack versions|Binaries]] of Tclssg perform worse.
