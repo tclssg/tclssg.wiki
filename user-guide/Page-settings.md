@@ -1,4 +1,4 @@
-Page settings are specified using page settings. Each page setting alters a parameter for just the page it is set on. Page settings are set at in the front matter (immediately at the top of a page source file) using Tcl dict syntax. Example:
+Page settings are set in the front matter (immediately at the top of a page source file) using the Tcl dict syntax. Each page setting alters a parameter for just the page it is set on. Example:
 
     {
         variableNameOne short_value
