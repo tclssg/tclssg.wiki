@@ -64,6 +64,7 @@ See [[the corresponding page|Using-deployCustom]].
 |---------------|------------------|-------------|
 | server | `ftp.hosting.example.net` | |
 | port | 21 | |
+| user | `user` | |
 | password | `{long password}` | 
 | path | `htdocs` | |
 
