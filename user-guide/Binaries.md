@@ -13,3 +13,5 @@ $ ldd ./tclssg-667a895c2b-tclkit-8.6.3-rhel5-ix86
 	libc.so.6 => /lib/libc.so.6 (0x48c7c000)
 	/lib/ld-linux.so.2 (0x48c56000)
 ```
+
+The `next` branch has automatically build per-push binaries on [BinTray](https://bintray.com/dbohdan/tclssg/starpacks).  This branch is missing features and is **not** yet ready for production.
