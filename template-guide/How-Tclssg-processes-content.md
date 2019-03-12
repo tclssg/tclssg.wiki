@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 The process is roughly like this:
 
 1. The website config is loaded and processed.

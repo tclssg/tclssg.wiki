@@ -14,4 +14,4 @@ tclsh ssg.tcl build /path/to/your/project/input-new
 
 3. Apply manual fixes as necessary.
 
-The migration may require manual changes.  Edit the website config, the presets, and the page frontmatter as necessary to fix any build and visual errors.  
+The migration may require manual changes.  Edit the website config, the presets, and the page frontmatter as necessary to fix any build and visual errors.

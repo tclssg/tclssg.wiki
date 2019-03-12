@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 Page settings are set in the front matter (immediately at the top of a page source file) using the Tcl dict syntax. Each page setting alters a parameter for just the page it is set on. Example:
 
     {

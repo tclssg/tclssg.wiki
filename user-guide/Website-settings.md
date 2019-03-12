@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 The following settings are specified in the file `website.conf` in `inputDir` and affect all pages. The format of `website.conf` is as follows:
 
     settingNameOne short_value

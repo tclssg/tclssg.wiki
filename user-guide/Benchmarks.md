@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 # 500 small input files test
 
 Tclssg version tested: 1.0.0b (commit 152e9e54b2)

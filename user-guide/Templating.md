@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 Templating involves including one of the following constructs in your markup. You can use templates in HTML in templates or in Markdown in page files when `expandMacrosInPages` is enabled.
 
 ### 1. `<% raw code %>`

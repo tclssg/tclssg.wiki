@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 Set the [[website setting|website settings]] `expandMacrosInPages` to 1 to use the macro files below.
 
 # img.tcl

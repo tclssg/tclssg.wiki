@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 | Term | Explanation |
 |---------|-------------|
 | Page | The main building block of your static website. A page is a file with the extension `.md` and Markdown content. When a typical page from the input directory is processed by Tclssg an HTML file is placed under the same relative path in the output directory with the same file name. For example, placing the page `test/page1.md` in `inputDir`  will generate the HTML file `test/page1.html` in `outputDir`. A page can be a blog post (see below) or not. |

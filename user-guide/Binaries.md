@@ -1,3 +1,5 @@
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+
 Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) of Tclssg's releases are available for Linux (x86 and x86-64), Windows and OS X. They can be found on the [releases](https://github.com/tclssg/tclssg/releases) page. See the [[note|Benchmarks#starpacks]] on performance.
 
 # Linux version
