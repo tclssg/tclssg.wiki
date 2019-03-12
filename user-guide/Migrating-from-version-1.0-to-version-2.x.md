@@ -1,4 +1,4 @@
-1. Migrate your website.
+1. Migrate your website with the migration tool.
 
 Run the migration tool.  It will create a copy of your website's `input/` directory with updated data.  In particular, it will translate your `website.conf` to the new format.  The `pageSettings` will be moved to a separate file called `presets/default`; the `blogPostSettings` will be moved to `presets/blog`.  The frontmatter of the pages will also be updated.  Because the new config and frontmatter format allows comments, the incompatible settings will be preserved, but commented out.  Note any warnings you receive at the end of the tool's run.
 
