@@ -9,7 +9,7 @@ Possible commands are:
 * `build [--debug] [--local] [--plugins]` — build a static website in `$outputDir` based on the data in `$inputDir`.
   * The option `--debug` makes Tclssg save the results of the intermediate build stages to disk in a separate debug directory (`debug` by default).
   * `--local` builds a local preview version of the website.  It differs from a normal deployment build in that its `url` setting is set according to the development web server configuration (see the command `serve`.)
-  * `--plugins` enables the build plugins in `$inputDir/plugins`.  This is a security risk, since the plugins are Tcl code that has full access to your system.  Only enable plugins on trusted website projects.
+  * `--plugins` enables the build plugins in `$inputDir/plugins`.  This is a [[security]] risk.
 * `clean` — delete all files in `$outputDir`.
 * `update [--yes]` — replace the static files in `$inputDir` that have matching ones in the project skeleton.  Tclssg will prompt you whether to replace each file unless you specify the option `--yes`.  This is used to update your website project when Tclssg itself is updated.
 * `deploy-copy` — copy the contents of `$outputDir` to the destination set in the configuration file `$inputDir/website.conf`.  This command can deploy your website to production if your build machine is your production web server or if you have the production web server's documents directory mounted as a local path.
