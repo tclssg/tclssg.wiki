@@ -1,5 +1,3 @@
-**This page covers version 2.0 of Tclssg.  See an earlier revision for version 1.0.**
-
 ```none
 $ ./ssg.tcl init example
 ---- 2019-07-17 10:13:37 UTC [info]
