@@ -2,14 +2,14 @@ Macros are expanded in Markdown.  See [[Templating]] for more information.  You 
 
 # Table of contents
 
-  * [Motivational example: responsive images with Bootstrap](#motivational-example-responsive-images-with-bootstrap)
+  * [Motivating example: responsive images with Bootstrap](#motivational-example-responsive-images-with-bootstrap)
   * [Standard macros](#standard-macros)
     * [img](#img)
       * [Usage](#usage)
     * [Footnotes](#footnotes)
       * [Usage](#usage-1)
 
-# Motivational example: responsive images with Bootstrap
+# Motivating example: responsive images with Bootstrap
 
 This subsection describes template commands included with Tclssg that are intended for use in page files.  They solve the problem of responsive images being awkward to include in Markdown and show how page template commands can be useful.
 
