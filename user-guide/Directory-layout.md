@@ -1,5 +1,3 @@
-**This page covers version 2.0 of Tclssg.  See an earlier revision for version 1.0.**
-
 The layout of the input directory is as follows:
 
 ```none
