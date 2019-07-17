@@ -1,6 +1,21 @@
 The following settings are specified in the file `website.conf` in `inputDir` and affect all pages.  See the [[Page settings]] for the syntax.  Like page settings all 0/1 website settings default to `0`.
 
-# Simple value settings
+# Table of contents
+
+  * [Simple value settings](#simple-value-settings)
+  * [Settings with subsettings](#settings-with-subsettings)
+    * [deployCopy](#deploycopy)
+    * [deployCustom](#deploycustom)
+    * [deployFTP](#deployftp)
+    * [markdown](#markdown)
+    * [rss](#rss)
+    * [server](#server)
+    * [sitemap](#sitemap)
+    * [tidy](#tidy)
+
+# Website settings
+
+## Simple value settings
 
 Those are the settings that take a single value.
 
@@ -15,21 +30,21 @@ Those are the settings that take a single value.
 | timezone | `:UTC`, `{}` | The time zone that applies to the dates on blog pages.  Leave empty to use your computer's the local time zone. |
 | prettyURLs | 0/1 | Generate URLs like http://example.com/blog/first-post/ and http://example.com/blog/tags/foo/ instead of http://example.com/blog/first-post.html and http://example.com/blog/tags/foo.html respectively. |
 
-# Settings with subsettings
+## Settings with subsettings
 
 The following settings are themselves Tcl dictionaries and may contain multiple keys and values.  In this section the subheaders are the setting names while the tables list the possible keys for each dictionary.
 
-## deployCopy
+### deployCopy
 
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
 | path | `/var/www/` | Sets the location to copy the output to when the command `deploy-copy` is run. |
 
-## deployCustom
+### deployCustom
 
 See [[the corresponding page|Using-deployCustom]].
 
-## deployFTP
+### deployFTP
 
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
@@ -41,14 +56,14 @@ See [[the corresponding page|Using-deployCustom]].
 
 The FTP deployment settings: the hostname and port of the server to upload the static website to, the FTP user name and password, and the destination path on the server.  The port is optional and defaults to 21, but all other settings are mandatory.  The password is not shown in Tclssg's logs.
 
-## markdown
+### markdown
 
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
 | converter | `{}`, `cmark` | The name of the command that converts Markdown to HTML.  Leave blank to use the default built-in converter. |
 | tabs | 0/1 | Whether to preserve tabs when converting Markdown to HTML.  Nonstandard, but useful for code. |
 
-## rss
+### rss
 
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
@@ -56,20 +71,20 @@ The FTP deployment settings: the hostname and port of the server to upload the s
 | feedDescription | `{This is my blog's RSS feed. New posts every week.}` | The `<description>` tag content in the RSS feed. |
 | tagFeeds | 0/1 | In addition to the main feed generate a separate RSS feed for each tag. |
 
-## server
+### server
 
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
 | host | `localhost` | The development HTTP server host to bind to. | 
 | port | `8080` | The development HTTP server port. | 
 
-## sitemap
+### sitemap
 
 | Setting name | Example value(s) | Description |
 |--------------|-----------------|-------------|
 | enable | 0/1 | Generate a [sitemap](https://en.wikipedia.org/wiki/Site_map) for the static website. This will create the file `sitemap.xml` in `outputDir` listing all the pages of the static website except those that are explicitly hidden from collections (see the page setting `{visibleIn collections}`). |
 
-## tidy
+### tidy
 
 | Setting name | Example value(s) | Description |
 |--------------|-----------------|-------------|
