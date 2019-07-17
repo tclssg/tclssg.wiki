@@ -32,6 +32,8 @@ foo {
 {foo qux} 42
 ```
 
+In settings that can be true or false (0/1) `1`, `true, `yes`, and `on` are treated as true and `0`, `false`, `no, and `off` are treated as false.
+
 # Table of contents
 
   * [Page settings](#page-settings)
