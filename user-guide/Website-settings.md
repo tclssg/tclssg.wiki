@@ -41,6 +41,13 @@ See [[the corresponding page|Using-deployCustom]].
 
 The FTP deployment settings: the hostname and port of the server to upload the static website to, the FTP user name and password, and the destination path on the server.  The port is optional and defaults to 21, but all other settings are mandatory.  The password is not shown in Tclssg's logs.
 
+## markdown
+
+| Setting name | Example value(s) | Description |
+|--------------|------------------|-------------|
+| converter | `{}`, `cmark` | The name of the command that converts Markdown to HTML.  Leave blank to use the default built-in converter. |
+| tabs | 0/1 | Whether to preserve tabs when converting Markdown to HTML.  Nonstandard, but useful for code. |
+
 ## rss
 
 | Setting name | Example value(s) | Description |
@@ -59,5 +66,13 @@ The FTP deployment settings: the hostname and port of the server to upload the s
 ## sitemap
 
 | Setting name | Example value(s) | Description |
-|---------------|------------------|-------------|
+|--------------|-----------------|-------------|
 | enable | 0/1 | Generate a [sitemap](https://en.wikipedia.org/wiki/Site_map) for the static website. This will create the file `sitemap.xml` in `outputDir` listing all the pages of the static website except those that are explicitly hidden from collections (see the page setting `{visibleIn collections}`). |
+
+## tidy
+
+| Setting name | Example value(s) | Description |
+|--------------|-----------------|-------------|
+| enable | 0/1 | Whether to pass HTML output through tidy-html5. |
+| options | `--drop-empty-elements 1 --tidy-mark 0` | The command line arguments to tidy-html5. |
+| path | `tidy`, `/usr/local/bin/tidy` | The path to the tidy-html5 executable. |
