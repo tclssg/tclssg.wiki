@@ -6,6 +6,7 @@
 * [[Markup]]
 * [[Templating]]
 * [[Macros]]
+* [[Data files]]
 * [[Page settings]]
 * [[Presets]]
 * [[Website settings]]
