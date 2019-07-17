@@ -1,6 +1,6 @@
 # User's guide
 
-## Basic topics
+## Essentials
 * [[Glossary]]
 * [[Usage]]
 * [[Sample session]]
@@ -10,14 +10,12 @@
 * [[Presets]]
 * [[Website settings]]
 
-## Intermediate topics
-* [[Using deployCustom]]
+## Customization and automation
 * [[Using a custom Bootstrap theme]]
-
-## Advanced topics
+* [[Using deployCustom]]
+* [[Templating]]
 * [[Macros]]
 * [[Data files]]
-* [[Templating]]
 
 ## Other
 * [[Migrating from version 1.0 to version 2.x]]
