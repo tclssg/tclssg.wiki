@@ -11,8 +11,8 @@ The setting `deployCustom` allows you to define complex deployment scenarios usi
     [...]
 
 In the example above `$outputDir` is replaced with the actual output directory path when the command is run.  The following variables are recognized and substituted:
-  * `$outputDir` (output directory);
-  * `$file` (current file path);
-  * `$rel` (current path relative to `$outputDir`).
+  * `$outputDir` — output directory;
+  * `$file` — current file path;
+  * `$rel` — current path relative to `$outputDir`.
 
 This means that if you put `file {echo $rel}` in `deployCustom` and run Tclssg with the command `./ssg.tcl deploy-custom ./website/input ./website/output` it will print the relative paths of all files in `./website/output`.
