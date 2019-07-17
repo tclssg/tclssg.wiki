@@ -1,5 +1,3 @@
-**This page covers version 2.0 of Tclssg.  See an earlier revision for 1.0.**
-
 The setting `deployCustom` allows you to define complex deployment scenarios using shell commands (on *nix) or `cmd.exe` commands (on Windows).  The value of `deployCustom` consists of three keys, `start`, `file`, and `end`.  The command under the key `file` is run for every file in `$outputDir`, while `start` and `end` are run once at the beginning and the end of the deployment operation respectively.  Here's an example of a `website.conf` that does SCP deployment on `./ssg.tcl deploy-custom`:
 
     [...]
