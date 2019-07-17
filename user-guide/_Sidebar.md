@@ -11,4 +11,5 @@
 * [[Using deployCustom]]
 * [[Using a custom Bootstrap theme]]
 * [[Sample session]]
+* [[Migrating from version 1.0 to version 2.x]]
 * [[FAQ]]
