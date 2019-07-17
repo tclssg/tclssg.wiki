@@ -7,6 +7,7 @@
 * [[Templating]]
 * [[Macros]]
 * [[Page settings]]
+* [[Presets]]
 * [[Website settings]]
 * [[Using deployCustom]]
 * [[Using a custom Bootstrap theme]]
