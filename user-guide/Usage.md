@@ -1,26 +1,25 @@
-**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+**This page covers version 2.0 of Tclssg.  See an earlier revision for version 1.0.**
 
     usage: ./ssg.tcl <command> [options] [inputDir [outputDir]]
 
-`inputDir` specifies the directory where the input for Tclssg is located. It defaults to `website/input` in the current directory.
-`outputDir` is where the static website's files are placed when the output is generated. When neither `inputDir` nor `outputDir` is supplied on the command line `outputDir` defaults to `website/output`; if `inputDir` is supplied but not `outputDir` then Tclssg will use the value of the setting `outputDir` in the configuration file `inputDir/website.conf`.
+`inputDir` specifies the directory where the input for Tclssg is located.  It defaults to `input` in the current directory.
+`outputDir` is where the website's files should be placed when the output is generated.  Defaults to `output`.  If `inputDir` is given but `outputDir` is not, Tclssg will try to use the value of the setting `outputDir` in the configuration file `$inputDir/website.conf` before revering to the default value.
 
-Possible commands are
+Possible commands are:
 
-* `init [--templates]` — сreate a new website project from the default project skeleton.
-
-> The option `--templates` will make `init` copy the template files from the project skeleton into a subdirectory named `templates` in `inputDir`. You should only use it if you intend to customize your page's layout (HTML code); it is not necessary if you only intend to customize the websites' look using CSS (including Bootstrap themes).
-
->By default your project will directly use the page template of the project skeleton. Not keeping a separate copy of the template is a good idea because it means you won't have to update it manually when a new version of Tclssg introduces changes to templating (which at this point in development it may).
-
-* `build [--debug]` — build a static website in `outputDir` based on the data in `inputDir`.
-
->The option `--debug` will make Tclssg save the results of intermediate stages of content processing to disk in a separate debug directory (`website/debug` by default).
-
-* `clean` — delete all files in `outputDir`.
-* `update [--templates] [--yes]` — replace static files in `inputDir` that have matching ones in the project skeleton with those in the project skeleton. Do the same with templates if the option `--templates` is given. Tclssg will prompt you whether to replace each file unless you specify the option `--yes`. This is used to update your website project when Tclssg itself is updated.
-* `deploy-copy` — copy files to the destination set in the configuration file (`website.conf`). This can be used if your build machine is your web server or if you have the server's documents directory mounted as a local path.
-* `deploy-custom` — execute a custom deploy command.
-* `deploy-ftp` — deploy files to the FTP server according to the FTP settings in the configuration file.
-* `serve` — start a local web server serving outputDir on port 8080.
-* `open` — open the index page in the default browser over *file://*.
+* `init` — сreate a new website project by copying the default project skeleton.
+* `build [--debug] [--local] [--plugins]` — build a static website in `$outputDir` based on the data in `$inputDir`.
+  * The option `--debug` makes Tclssg save the results of the intermediate build stages to disk in a separate debug directory (`debug` by default).
+  * `--local` builds a local preview version of the website.  It differs from a normal deployment build in that its `url` setting is set according to the development web server configuration (see the command `serve`.)
+  * `--plugins` enables the build plugins in `$inputDir/plugins`.  This is a security risk, since the plugins are Tcl code that has full access to your system.  Only enable plugins on trusted website projects.
+* `clean` — delete all files in `$outputDir`.
+* `update [--yes]` — replace the static files in `$inputDir` that have matching ones in the project skeleton.  Tclssg will prompt you whether to replace each file unless you specify the option `--yes`.  This is used to update your website project when Tclssg itself is updated.
+* `deploy-copy` — copy the contents of `$outputDir` to the destination set in the configuration file `$inputDir/website.conf`.  This command can deploy your website to production if your build machine is your production web server or if you have the production web server's documents directory mounted as a local path.
+* `deploy-custom` — execute a custom deployment command.  See [[Using deployCustom]].
+* `deploy-ftp` — deploy files to an FTP server according to the FTP settings in the configuration file.
+* `open` — open the index page in the default web browser over the *file://* protocol.
+* `serve [--browse] [--verbose]` — start a development web server serving `$outputDir`.  By default the server starts on port 8080.
+  * `--browse` — Open the website in your default web browser.
+  * `--verbose` — Output a verbose access log.
+* `version` — Print the Tclssg version and, if available, Git commit.
+* `help` — Show the help message.
