@@ -32,6 +32,23 @@ foo {
 {foo qux} 42
 ```
 
+# Table of contents
+
+  * [Page settings](#page-settings)
+    * [Basic page information](#basic-page-information)
+    * [Inserting verbatim HTML content](#inserting-verbatim-html-content)
+    * [Output document appearance](#output-document-appearance)
+      * [bootstrap](#bootstrap)
+      * [navbar](#navbar)
+      * [show](#show)
+      * [sidebar](#sidebar)
+        * [links](#links)
+        * [note](#note)
+        * [tagCloud](#tagcloud)
+    * [Page visibility](#page-visibility)
+      * [visibleIn](#visiblein)
+    * [Comments](#comments)
+
 # Page settings
 
 All 0/1 settings default to `0` unless noted otherwise.  Settings that only apply to blog posts are indicated as such.
