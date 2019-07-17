@@ -1,18 +1,40 @@
-**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+**WIP**
 
-Page settings are set in the front matter (immediately at the top of a page source file) using the Tcl dict syntax. Each page setting alters a parameter for just the page it is set on. Example:
+Page settings are set in the front matter (immediately at the top of a page source file) using the Tcl dict syntax.  Each page setting alters a parameter for just the page it is set on.  To set a page variable for more than one page at the same time use [[presets]].  Here is an example of a page's settings.
 
-    {
-        variableNameOne short_value
-        variableNameTwo {A variable value with spaces.}
+```none
+{
+    # Comment the first.
+    keyOne value # Another comment.
+    keyTwo {A value with spaces.}
+    keyThree {
+        nestedKey nestedKey'sValue
     }
-    Lorem ipsum... (The rest of the page content follows.)
+}
+Lorem ipsum... (The rest of the page content follows.)
+```
 
-Values can be quoted with braces (`{value}`) or double quotes (`"value"`). To set a page variable **for more than one page** at once use the [[website settings]] `pageSettings` and `blogPostSettings`.
+Values can be quoted with braces (`{value}`) or double quotes (`"value"`).
 
-The following settings have an effect for **any page** they are set on.
+There is a shortcut syntax for nested settings.  The following are equivalent:
+
+```none
+foo {
+    bar {
+        baz 5
+    }
+    qux 42
+}
+```
+
+```none
+{foo bar baz} 5 
+{foo qux} 42
+```
 
 ### Basic page information
+
+The following settings have an effect on **any page** they are set on.
 
 | Setting name | Example value(s) | Description |
 |---------------|------------------|-------------|
