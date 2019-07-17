@@ -60,4 +60,4 @@ The FTP deployment settings: the hostname and port of the server to upload the s
 
 | Setting name | Example value(s) | Description |
 |---------------|------------------|-------------|
-| enable | 0/1 | Generate a [sitemap](https://en.wikipedia.org/wiki/Site_map) for the static website. This will create the file `sitemap.xml` in `outputDir` listing all the pages of the static website except those that are explicitly hidden from collections (see the page setting `hideFromCollections`). |
+| enable | 0/1 | Generate a [sitemap](https://en.wikipedia.org/wiki/Site_map) for the static website. This will create the file `sitemap.xml` in `outputDir` listing all the pages of the static website except those that are explicitly hidden from collections (see the page setting `{visibleIn collections}`). |
