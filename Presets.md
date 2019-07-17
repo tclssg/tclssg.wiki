@@ -1,0 +1,1 @@
+Presets are a mechanism for reuse of page settings.  They are stored in the directory `$inputDir/presets/`.  The default presets (from `$inputDir/presets/default`) are automatically applied to all pages.  Page settings override presets.
