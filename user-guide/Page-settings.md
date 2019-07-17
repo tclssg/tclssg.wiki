@@ -1,5 +1,3 @@
-**WIP**
-
 Page settings are set in the front matter (immediately at the top of a page source file) using the Tcl dict syntax.  Each page setting alters a parameter for just the page it is set on.  To set a page variable for more than one page at the same time use [[presets]].  Here is an example of a page's settings.
 
 ```none
@@ -75,7 +73,7 @@ All 0/1 settings default to `0` unless noted otherwise.  Settings that only appl
 
 | Setting name | Example value(s) |
 |--------------|------------------|
-| `{head top}` | `<link rel="stylesheet" href="./page-specific.css">` | 
+| `{head top}` | `<link rel="stylesheet" href="/page-specific.css">` | 
 | `{head bottom}` | `<style>...</style>` | 
 | `{body top}` | `<b>Hello!</b>` | 
 | `{body bottom}` | `<b>Hello!</b>` | 
