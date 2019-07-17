@@ -1,5 +1,3 @@
-**This page covers version 2.0 of Tclssg.  See an earlier revision for version 1.0.**
-
     usage: ./ssg.tcl <command> [options] [inputDir [outputDir]]
 
 `inputDir` specifies the directory where the input for Tclssg is located.  It defaults to `input` in the current directory.
