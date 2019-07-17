@@ -1,20 +1,25 @@
-**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+**This page covers version 2.0 of Tclssg.  See an earlier revision for version 1.0.**
 
-The default layout of the input directory is as follows:
+The layout of the input directory is as follows:
 
-    .
-    ├── pages <-- Markdown files from which HTML is generated.
-    │   ├── blog <-- Blog posts.
-    │   │   └── index.md <-- Blog index page with the tag list and blog posts
-    │   │                    in a chronological order.
-    │   └── index.md <-- Website index page.
-    ├── static <-- Files copied verbatim to the output directory.
-    │   └── images <-- The default location for image files.
-    ├── templates <-- The website's layout templates (HTML + Tcl).
-    │   ├── common.tcl
-    │   ├── ...
-    │   ├── article.thtml
-    │   └── bootstrap.thtml
-    └── website.conf <-- The configuration file.
-
-Once you've initialized your website project with `init` you can customize it by specifying general and per-page settings. Specify its general settings in `website.conf` and the per-page settings in the individual page files. Those are two different categories of settings but defaults for page settings can be set in `website.conf` (look for `pageSettings` below).
+```none
+.
+├── blog <-- Blog posts go here.
+│   ├── index.md 
+│   └── tags
+│       └── tag.md
+├── data <-- Data files (JSON, CSV, etc.) that your page macros can use
+│            to, e.g., generate tables.
+├── index.md <-- Website index page.
+├── output <-- What that you deploy to your web server.
+├── plugins <-- Tcl code for the custom build plugins.
+├── presets <-- Canned page settings.
+│   ├── blog
+│   └── default
+├── static <-- Files copied verbatim to the output directory.
+│   ├── images <-- The default location for image files.
+│   └── vendor
+│       └── bootstrap <-- A vendored copy of Bootstrap.
+├── templates <-- The website's custom layout templates (HTML + Tcl).
+└── website.conf <-- The configuration file.
+```
