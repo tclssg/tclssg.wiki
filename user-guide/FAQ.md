@@ -1,5 +1,14 @@
 ## Table of contents
 
+  * [How do I enable macros in pages?](#how-do-i-enable-macros-in-pages)
+  * [Can I have different pages use different template files?](#can-i-have-different-pages-use-different-template-files)
+  * [How do I generate a page with the ten latest blog posts?](#how-do-i-generate-a-page-with-the-ten-latest-blog-posts)
+  * [How do I change the CSS on just some of the pages?](#how-do-i-change-the-css-on-just-some-of-the-pages)
+  * [How do I add a logo to the top menu of my website?](#how-do-i-add-a-logo-to-the-top-menu-of-my-website)
+  * [How do I customize the look of Tclssg?](#how-do-i-customize-the-look-of-tclssg)
+  * [Tclssg takes a long time to build my website. What do I do?](#tclssg-takes-a-long-time-to-build-my-website-what-do-i-do)
+
+
 ## How do I enable macros in pages?
 
 Put the line
