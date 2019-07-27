@@ -69,7 +69,7 @@ $ find benchmark1/output -type f | wc -l
 686
 ```
 
-The data used above can be found in https://github.com/tclssg/benchmark-data/tree/04b42936fa9c6c40100da89da2c37d97596afbc5.
+The data used above can be found in https://github.com/tclssg/benchmark-data/commit/be75f7f5f44bd03e6067e39f04579ef0a814b386.
 
 ### Hardware
 
