@@ -69,7 +69,7 @@ $ find benchmark1/output -type f | wc -l
 686
 ```
 
-The data used above can be found in https://github.com/tclssg/benchmark-data/commit/be75f7f5f44bd03e6067e39f04579ef0a814b386.
+The data used above can be found in https://github.com/tclssg/benchmark-data/commit/06f42af104eaf3d59cc278e3664a7dd1957c9125.
 
 ### Hardware
 
@@ -77,4 +77,4 @@ The benchmark ran on a desktop PC with a Pentium Dual-Core E5200 CPU, 4 GB RAM, 
 
 ### Starpacks
 
-[[Starpack versions|Binaries]] of Tclssg have a longer startup time.  They may also run slower.
+[[Starpack versions|Binaries]] of Tclssg take longer to start, but should run with the same speed.
