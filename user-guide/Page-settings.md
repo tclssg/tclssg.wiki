@@ -62,7 +62,7 @@ All 0/1 settings default to `0` unless noted otherwise.  Settings that only appl
 | `author` | `McPerson` | The name of the author or the person responsible for the page.  Will be displayed under the title. |
 | `blogPost` | 0/1 | If this is set to 1 the page will be a blog post. It will show in the blog post list. |
 | `copyright` | `{Copyright © $year You. See our <a href="$root/privacy.html">privacy policy</a>.}` | A copyright line to display in the footer.  HTML is allowed in the copyright notice, and the following variables are recognized and substituted: `$root` for the relative path to the website root and `$year` for the current year. |
-| `charset` | `utf-8` | |
+| `charset` | `utf-8` | Sets the value `foo` in the `<meta charset="foo">` HTML tag. |
 | `date` | `2014`, `2014/06/23`, `2014-06-23`, `2014-06-23 14:35`, `2014-06-23 14:35:01` | Blog posts are sorted by the `date` field.  The date must be in an [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)-like format of year-month-day-hour-minute-second.  Dashes, spaces, colons, slashes, dots and `T` are all treated the same for sorting, so `2014-06-23T14:35:01` is equivalent to `2014 06 23 14 35 01`. |
 | `description` | `{This is the main page of my website.}` | The content of the `<meta name="description">` tag.  You should **not** set this one to the same value for multiple pages; see Matt Cutts [on the matter](https://www.youtube.com/watch?v=W4gr88oHb-k). |
 | `imagePath` | `/images` | An absolute path to the image directory.  Used by the `[img-local]` macro. |
