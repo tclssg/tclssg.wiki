@@ -107,7 +107,7 @@ These settings allow you to insert custom HTML after the tag `<head>`, before th
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
 | `brand` | `{}` | When not empty, replaces the value of the website config setting `websiteTitle` in Bootstrap's `.navbar-brand` link.  |
-| `items` | `{ Home $indexLink Blog $blogIndexLink Contact {$rootDirPath/contact.html}`  | The list of items to display in the navbar at the top of the page.  The format of the list is `{LinkText LinkHref LinkText LinkHref...}`. |
+| `items` | `{ Home / Blog /blog/ Contact /contact.html}`  | The list of items to display in the navbar at the top of the page.  The format of the list is `{LinkText LinkHref LinkText LinkHref...}`. |
 
 ### `sidebar`
 
