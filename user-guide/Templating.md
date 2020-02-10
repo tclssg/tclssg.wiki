@@ -7,7 +7,7 @@ Wraps code around content.  This is typically used for loops.
 ### Examples
 #### In a page file (Markdown)
 
-Using this requires setting `expandMacrosInPages` to `1` in `website.conf`.
+Using this requires setting `macros` to `1` in `website.conf`.
 
     <% foreach city $cities { %>
     * <%= $city %>
