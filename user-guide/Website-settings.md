@@ -27,7 +27,7 @@ Those are the settings that take a single value.
 | blogPostsPerFile | 10 | The maximum number of the blog posts that can be placed on one collection page (i.e., in one blog index page or tag page HTML file). |
 | sortTagsBy | `frequency`, `name` | Determines the order in which tags are displayed in the tag cloud.  Currently there are two possible settings: `frequency` (most often used tags first) and `name` (default; sort tags alphabetically by the name of the tag itself). |
 | macros | 0/1 | Whether template macros are allowed in pages.  If set to a false value macro code in a page will be treated as Markdown text just like the rest of the page. |
-| timezone | `:UTC`, `{}` | The time zone that applies to the dates on blog pages.  Leave empty to use your computer's the local time zone. |
+| timezone | `:UTC`, `{}` | The time zone that applies to the dates on blog pages.  Leave empty to use your computer's local time zone. |
 | prettyURLs | 0/1 | Generate URLs like http://example.com/blog/first-post/ and http://example.com/blog/tags/foo/ instead of http://example.com/blog/first-post.html and http://example.com/blog/tags/foo.html respectively. |
 
 ## Settings with subsettings
