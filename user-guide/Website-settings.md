@@ -21,13 +21,11 @@ Those are the settings that take a single value.
 
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
-| websiteTitle | `{My Awesome Website}` | The text that is displayed in the navbar at the top of every page (Bootstrap's `navbar-brand`) and appended to the `<title>` tag of every page's HTML output.  For this example value the `<title>` of a page will say "Hello! &#124; My Awesome Website" if its `title` is `Hello!` .  |
 | url | `http://example.com/` | The base URL of your static website.  It is used for sitemap generation and absolute links such as those in the RSS feed or canonical URLs.  The trailing slash is mandatory. |
 | outputDir | `../output`, `/var/www/` | The destination directory under which HTML output is produced if no `outputDir` is given in the command line arguments. Relative paths are interpreted as relative to `inputDir`.  For example, if `outputDir` is set to `../output` and you run Tclssg with the command line arguments `build myproject/input`, the effective output directory will be `myproject/output`. |
 | blogPostsPerFile | 10 | The maximum number of the blog posts that can be placed on one collection page (i.e., in one blog index page or tag page HTML file). |
-| sortTagsBy | `frequency`, `name` | Determines the order in which tags are displayed in the tag cloud.  Currently there are two possible settings: `frequency` (most often used tags first) and `name` (default; sort tags alphabetically by the name of the tag itself). |
 | macros | 0/1 | Whether template macros are allowed in pages.  If set to a false value macro code in a page will be treated as Markdown text just like the rest of the page. |
-| timezone | `:UTC`, `{}` | The time zone that applies to the dates on blog pages.  Leave empty to use your computer's local time zone. |
+
 | prettyURLs | 0/1 | Generate URLs like http://example.com/blog/first-post/ and http://example.com/blog/tags/foo/ instead of http://example.com/blog/first-post.html and http://example.com/blog/tags/foo.html respectively. |
 
 ## Settings with subsettings
