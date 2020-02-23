@@ -141,6 +141,7 @@ Blog posts only.
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
 | `enable` | 0/1 | True by default.  Show the list of all tags with links to the appropriate tag pages. |
+| `hide` | `foo`, `category:tech category:entertainment` | A list of tags not to show in the tag cloud. |
 | `max`, `maxTags` | 50 | The maximum number of tags to show. |
 | `sortBy` | `frequency`, `name` | Determines the order in which tags are displayed in the tag cloud.  Currently there are two possible settings: `frequency` (most often used tags first) and `name` (default; sort tags alphabetically by the name of the tag itself). |
 
