@@ -67,10 +67,15 @@ All 0/1 settings default to `0` unless noted otherwise.  Settings that only appl
 | `description` | `{This is the main page of my website.}` | The content of the `<meta name="description">` tag.  You should **not** set this one to the same value for multiple pages; see Matt Cutts [on the matter](https://www.youtube.com/watch?v=W4gr88oHb-k). |
 | `imagePath` | `/images` | An absolute path to the image directory.  Used by the `[img-local]` macro. |
 | `modified` | same as `date` | Used to indicate when the content was last changed.  Not used for sorting. |
-| `moreText` | `{(<a href="$link">read on</a>)}` | Blog posts only.  What appears at the end of the teaser (the content before `<!-- more -->`) on the blog index page; `$link` in `moreText` is replaced with a link to the full blog post. moreText is set to `(...)` (without a link to the page) by default. |
+| `{more markup}` | `{(<a href="$link">$text</a>)}` | Blog posts only.  What appears at the end of the teaser (the content before `<!-- more -->`) on index and tag pages; `$link` is replaced with a link to the full blog post and `$text` with the value of `{more text}`. |
+| `{more text}` | `read more`, `...` | The human-readable customizable text for the "more" link.
 | `presets` | `{}`, `blog`, `foo bar baz` | The list of [[presets]] to apply to the page. |
 | `tags` | `{tag1 tag2 {tag three with multiple words} {tag four} tag-five}` | Blog posts only.  Blog post tags for categorization. Each tag will link to its respective tag page. |
+| `{timezone date}` | `UTC`, `{}` | If set and not empty, this value is used when scanning the page's `date` and `modified` when they don't contain a time zone themselves.  It is also used to add a time zone to the attribute `datetime` of the `<time>` tags for `date` and `modified`. |
+| `{timezone show}` | 0/1 | Whether to show `{timezone text}`. |
+| `{timezone text}` | `{}`, `Coordinated Universal Time` | A human-readable name of the time zone. |
 | `title` | `{Some title}` | The title of the individual page.  By default goes in the `<title>` tag and the article header at the top of the page.  It is also used as the text for sidebar links to the page. |
+| websiteTitle | `{My Awesome Website}` | The text that is displayed in the navbar at the top of every page (Bootstrap's `navbar-brand`) and appended to the `<title>` tag of every page's HTML output.  For this example value the `<title>` of a page will say "Hello! &#124; My Awesome Website" if its `title` is `Hello!` .  |
 
 ## Inserting verbatim HTML content
 
@@ -136,7 +141,8 @@ Blog posts only.
 | Setting name | Example value(s) | Description |
 |--------------|------------------|-------------|
 | `enable` | 0/1 | True by default.  Show the list of all tags with links to the appropriate tag pages. |
-| `max` | 50 | The maximum number of tags to show. |
+| `max`, `maxTags` | 50 | The maximum number of tags to show. |
+| `sortBy` | `frequency`, `name` | Determines the order in which tags are displayed in the tag cloud.  Currently there are two possible settings: `frequency` (most often used tags first) and `name` (default; sort tags alphabetically by the name of the tag itself). |
 
 ### `show`
 
