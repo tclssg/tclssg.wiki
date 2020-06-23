@@ -1,4 +1,4 @@
-How to add syntax highlighting in code blocks to Tclssg, [courtesy @mpcjanssen](https://github.com/tclssg/tclssg/issues/58#issuecomment-648117862).
+How to add syntax highlighting in code blocks to a website generated with Tclssg, [courtesy @mpcjanssen](https://github.com/tclssg/tclssg/issues/58#issuecomment-648117862).
 
 > With the commit adding code blocks with language classes to the markdown parser, adding code highlighting using highlightjs is trivial.
 >
