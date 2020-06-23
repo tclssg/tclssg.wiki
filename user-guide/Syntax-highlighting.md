@@ -1,4 +1,4 @@
-How to add syntax highlighting to Tclssg, [courtesy @mpcjanssen](https://github.com/tclssg/tclssg/issues/58#issuecomment-648117862).
+How to add syntax highlighting in code blocks to Tclssg, [courtesy @mpcjanssen](https://github.com/tclssg/tclssg/issues/58#issuecomment-648117862).
 
 > With the commit adding code blocks with language classes to the markdown parser, adding code highlighting using highlightjs is trivial.
 >
@@ -8,11 +8,11 @@ How to add syntax highlighting to Tclssg, [courtesy @mpcjanssen](https://github.
 > For each applicable preset in /presets at the following stanza:
 >
 > ```
-{head top} {
-<link rel="stylesheet" href="/vendor/highlightjs/styles/github.css">
-<script src="/vendor/highlightjs/highlight.pack.js"></script>
-<script>hljs.initHighlightingOnLoad();</script>
-}
-```
-
-You can replace github with any supported style.
+> {head top} {
+> <link rel="stylesheet" href="/vendor/highlightjs/styles/github.css">
+> <script src="/vendor/highlightjs/highlight.pack.js"></script>
+> <script>hljs.initHighlightingOnLoad();</script>
+> }
+> ```
+>
+>You can replace github with any supported style.
