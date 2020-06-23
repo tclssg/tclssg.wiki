@@ -20,4 +20,5 @@
 ## Other
 * [[Migrating from version 1.0 to version 2.x]]
 * [[Security]]
+* [[Syntax highlighting]]
 * [[FAQ]]
