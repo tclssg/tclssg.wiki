@@ -1,4 +1,6 @@
-How to add syntax highlighting in code blocks to a website generated with Tclssg, [courtesy @mpcjanssen](https://github.com/tclssg/tclssg/issues/58#issuecomment-648117862).
+# Option 1: In-browser with JavaScript
+
+The following is a way to add syntax highlighting in code blocks to a website generated with Tclssg, [courtesy @mpcjanssen](https://github.com/tclssg/tclssg/issues/58#issuecomment-648117862).
 
 > With the commit adding code blocks with language classes to the markdown parser, adding code highlighting using highlightjs is trivial.
 >
@@ -16,3 +18,7 @@ How to add syntax highlighting in code blocks to a website generated with Tclssg
 > ```
 >
 >You can replace github with any supported style.
+
+# Option 2: Build-time via Pygments
+
+A [Tclssg plugin](https://github.com/mpcjanssen/mpcjanssen.nl/blob/master/website/plugins/10-pygments.tcl) adds a macro that shells out to `pygmentize`, the command line interface to [Pygments](https://pygments.org/), to apply syntax highlighting at build time.  You will need to include a Pygments stylesheet.
