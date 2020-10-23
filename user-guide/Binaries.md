@@ -1,4 +1,4 @@
-Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) are available for Linux (x86 and x86-64), Windows, and macOS.  They are automatically built and uploaded on [BinTray](https://bintray.com/dbohdan/tclssg/starpacks#files) after every Git push.
+Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) are available for Linux (x86 and x86-64), Windows, and macOS.  They are automatically built and uploaded on [Bintray](https://bintray.com/dbohdan/tclssg/starpacks#files) after every Git push.
 
 # Linux version
 
