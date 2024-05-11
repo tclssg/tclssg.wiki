@@ -1,33 +1,33 @@
 # 500 small input files test
 
-Tclssg version tested: 2.0.0-beta-5 (commit c1ab12a496)
+Tclssg version benchmarked: 2.3.0 (commit 02e0eb4f5f).
 
 ## Using the built-in Markdown package
 
 ```none
 > time -v ../tclssg/ssg.tcl build benchmark1/input |& awk {/(time|CPU|set size)/}
 	Command being timed: "../tclssg/ssg.tcl build benchmark1/input"
-	User time (seconds): 35.82
-	System time (seconds): 0.69
-	Percent of CPU this job got: 92%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:39.64
-	Maximum resident set size (kbytes): 21688
+	User time (seconds): 18.10
+	System time (seconds): 2.93
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.19
+	Maximum resident set size (kbytes): 19864
 	Average resident set size (kbytes): 0
 > time -v ../tclssg/ssg.tcl build benchmark1/input |& awk {/(time|CPU|set size)/}
 	Command being timed: "../tclssg/ssg.tcl build benchmark1/input"
-	User time (seconds): 35.81
-	System time (seconds): 0.50
-	Percent of CPU this job got: 95%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.99
-	Maximum resident set size (kbytes): 21836
+	User time (seconds): 18.26
+	System time (seconds): 2.94
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.60
+	Maximum resident set size (kbytes): 19864
 	Average resident set size (kbytes): 0
 > time -v ../tclssg/ssg.tcl build benchmark1/input |& awk {/(time|CPU|set size)/}
 	Command being timed: "../tclssg/ssg.tcl build benchmark1/input"
-	User time (seconds): 35.45
-	System time (seconds): 0.57
-	Percent of CPU this job got: 95%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.77
-	Maximum resident set size (kbytes): 21808
+	User time (seconds): 19.66
+	System time (seconds): 3.15
+	Percent of CPU this job got: 87%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.99
+	Maximum resident set size (kbytes): 19816
 	Average resident set size (kbytes): 0
 ```
 
@@ -36,27 +36,28 @@ Tclssg version tested: 2.0.0-beta-5 (commit c1ab12a496)
 ```none
 > time -v ../tclssg/ssg.tcl build benchmark1/input |& awk {/(time|CPU|set size)/}
 	Command being timed: "../tclssg/ssg.tcl build benchmark1/input"
-	User time (seconds): 31.48
-	System time (seconds): 1.45
-	Percent of CPU this job got: 95%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.34
-	Maximum resident set size (kbytes): 21408
+	User time (seconds): 12.35
+	System time (seconds): 4.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.54
+	Maximum resident set size (kbytes): 19664
 	Average resident set size (kbytes): 0
 > time -v ../tclssg/ssg.tcl build benchmark1/input |& awk {/(time|CPU|set size)/}
 	Command being timed: "../tclssg/ssg.tcl build benchmark1/input"
-	User time (seconds): 31.78
-	System time (seconds): 1.62
-	Percent of CPU this job got: 91%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.48
-	Maximum resident set size (kbytes): 21380
+	User time (seconds): 12.33
+	System time (seconds): 4.28
+	Percent of CPU this job got: 93%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.71
+	Maximum resident set size (kbytes): 19436
 	Average resident set size (kbytes): 0
 > time -v ../tclssg/ssg.tcl build benchmark1/input |& awk {/(time|CPU|set size)/}
 	Command being timed: "../tclssg/ssg.tcl build benchmark1/input"
-	User time (seconds): 32.05
-	System time (seconds): 1.60
-	Percent of CPU this job got: 90%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.21
-	Maximum resident set size (kbytes): 21304
+	User time (seconds): 12.26
+	System time (seconds): 4.36
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.95
+	Maximum resident set size (kbytes): 19632
+	Average resident set size (kbytes): 0
 ```
 
 ## General information
@@ -68,12 +69,15 @@ $ find benchmark1/output -type f | wc -l
 686
 ```
 
-The data used above can be found in https://github.com/tclssg/benchmark-data/commit/06f42af104eaf3d59cc278e3664a7dd1957c9125.
+The data used above can be found in <https://github.com/tclssg/benchmark-data/commit/06f42af104eaf3d59cc278e3664a7dd1957c9125>.
 
 ### Hardware
 
-The benchmark ran on a desktop PC with a Pentium Dual-Core E5200 CPU, 4 GB RAM, and a 1 TB spinning rust HDD with Ubuntu 18.04.4 (Linux kernel version 5.3.0-28-generic x86_64).  The benchmark and Tclssg files were stored on ZFS.  The tasks were performed with some applications open in the background.
+The benchmark ran on a ThinkPad T400 laptop with an Intel Core 2 Duo P8400 CPU, 6 GiB RAM, and an Intel 330 SSD with Debian 12.5 (Linux kernel version 6.1.0-20-amd64).
+The benchmark and Tclssg files were stored on ZFS.
+The tasks were performed with some applications open in the background.
 
 ### Starpacks
 
-[[Starpack versions|Binaries]] of Tclssg take longer to start, but should run with the same speed.
+[[Starpack versions|Binaries]] of Tclssg take longer to start
+but should run at the same speed.
