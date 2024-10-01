@@ -1,4 +1,4 @@
-Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) are available for Linux (x86 and x86-64), Windows, and macOS (OS X 10.5 or later).  Binaries are automatically built by [GitHub Actions](https://github.com/tclssg/tclssg/actions) for every Git push.
+Self-contained binaries (["Starpacks"](http://wiki.tcl.tk/3663) in Tcl terminology) are available for Linux (x86 and x86-64), Windows, and macOS (OS X 10.5 or later) for Tclssg 2.  Binaries are automatically built by [GitHub Actions](https://github.com/tclssg/tclssg/actions) for every Git push.
 
 ## Linux version
 
