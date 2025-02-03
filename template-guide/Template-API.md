@@ -4,19 +4,19 @@ In a template interpreter you get everything available in a `::safe` interpreter
 
 | Template interpreter alias   | Tcl command           | Description |
 |------------------------------|-----------------------|-------------|
-| ::base64::encode            | ::base64::encode |
 | ::base64::decode            | ::base64::decode |
+| ::base64::encode            | ::base64::encode |
 | ::csv::iscomplete           | ::csv::iscomplete |
 | ::csv::split                | ::csv::split |
 | ::json::json2dict           | ::json::json2dict |
 | ::puts                      | ::puts |
-| markdown-to-html            | ::tclssg::converters::markdown::markdown-to-html |
 | inline-markdown-to-html     | ::tclssg::converters::markdown::inline-markdown-to-html |
+| markdown-to-html            | ::tclssg::converters::markdown::markdown-to-html |
 | db                          | ::tclssg::db |
-| dict-default-get            | ::tclssg::utils::dict-default-get |
+| dict-getdef                 | ::tclssg::utils::dict-getdef |
 | replace-path-root           | ::tclssg::utils::replace-path-root |
-| slugify                     | ::tclssg::utils::slugify |
 | sha256                      | ::tclssg::utils::sha256 |
+| slugify                     | ::tclssg::utils::slugify |
 | version                     | ::tclssg::version |
 | indent                      | ::textutil::indent |
 
