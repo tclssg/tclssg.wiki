@@ -70,7 +70,7 @@ All 0/1 settings default to `0` unless noted otherwise.  Settings that only appl
 | `{more markup}` | `{(<a href="$link">$text</a>)}` | Blog posts only.  What appears at the end of the teaser (the content before `<!-- more -->`) on index and tag pages; `$link` is replaced with a link to the full blog post and `$text` with the value of `{more text}`. |
 | `{more text}` | `read more`, `...` | The human-readable customizable text for the "more" link.
 | `presets` | `{}`, `blog`, `foo bar baz` | The list of [[presets]] to apply to the page. |
-| `tags` | `{tag1 tag2 {tag three with multiple words} {tag four} tag-five}` | Blog posts only.  Blog post tags for categorization. Each tag will link to its respective tag page. |
+| `tags` | `{tag1 tag2 {tag three with multiple words} {tag four} tag-five}` | Blog posts only.  Blog post tags for categorization. Each tag will link to its respective tag page. Tags are considered distinct if they have differt _slugs_. The slug is the result of translating text to lower case and replacing spaces and punctuation with dashes. For example the slug for `  HeLlO,   wOrLd! ` is `hello-world`. Tag page filenames are determined by the tag slug. The slug is returned `::tclssg::utils::slugify`; see [[Template API]]. |
 | `{timezone date}` | `UTC`, `{}` | If set and not empty, this value is used when scanning the page's `date` and `modified` when they don't contain a time zone themselves.  It is also used to add a time zone to the attribute `datetime` of the `<time>` tags for `date` and `modified`. |
 | `{timezone show}` | 0/1 | Whether to show `{timezone text}`. |
 | `{timezone text}` | `{}`, `Coordinated Universal Time` | A human-readable name of the time zone. |
