@@ -20,5 +20,5 @@
 ## Other
 * [[Code syntax highlighting]]
 * [[FAQ]]
-* [[Migrating from version 1.0 to version 2.x]]
+* [[Migrating from version 1.0 to version 3.x]]
 * [[Security]]

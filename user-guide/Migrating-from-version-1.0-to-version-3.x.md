@@ -6,7 +6,7 @@ Run the migration tool.  It will create a copy of your website's `input/` direct
 tclsh tools/migrate.tcl /path/to/your/project/input /path/to/your/project/input-new
 ```
 
-2. Try building the updated website with Tclssg 2.x.
+2. Try building the updated website with Tclssg 3.x.
 
 ```
 tclsh ssg.tcl build /path/to/your/project/input-new

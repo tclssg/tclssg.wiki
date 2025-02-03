@@ -1,4 +1,4 @@
-**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 2.x.**
+**This page covers version 1.0 of Tclssg.  It has not yet been updated for version 3.x.**
 
 # General performance tips
 
