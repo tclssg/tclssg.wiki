@@ -79,5 +79,4 @@ The tasks were performed with some applications open in the background.
 
 ### Starpacks
 
-[[Starpack versions|Binaries]] of Tclssg take longer to start
-but should run at the same speed.
+[[Starpack versions|Binaries]] of Tclssg take longer to start but should run at the same speed.

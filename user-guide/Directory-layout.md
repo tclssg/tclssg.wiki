@@ -3,7 +3,7 @@ The layout of the input directory is as follows:
 ```none
 .
 ├── blog <-- Blog posts go here.
-│   ├── index.md 
+│   ├── index.md
 │   └── tags
 │       └── tag.md
 ├── data <-- Data files (JSON, CSV, etc.) that your page macros can use

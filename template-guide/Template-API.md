@@ -1,4 +1,4 @@
-In a template interpreter you get everything available in a `::safe` interpreter by default plus the following:
+In a template interpreter, you get everything available in a `::safe` interpreter by default, plus the following:
 
 # Template interpreter built-ins
 
@@ -22,4 +22,4 @@ In a template interpreter you get everything available in a `::safe` interpreter
 
 # Standard library
 
-Additional command are implemented in `lib/templates/*`.  In particular, `common.tcl` and `templates.tcl` contain helper commands.  `locale.tcl` implements a small [msgcat](https://wiki.tcl-lang.org/page/msgcat) replacement for the localization of text message found in templates.
+Additional commands are implemented in `lib/templates/*`. In particular, `common.tcl` and `templates.tcl` contain helper commands. `locale.tcl` implements a small [msgcat](https://wiki.tcl-lang.org/page/msgcat) replacement for the localization of text messages found in templates.
