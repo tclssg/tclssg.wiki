@@ -1,4 +1,4 @@
-Tclssg uses [Markdown](http://daringfireball.net/projects/markdown/syntax) with a table extension.  You use `<!-- more -->` to designate the break between the teaser (the part of the article shown on the blog index and on tag pages) and the rest of the content.  Example:
+Tclssg uses [Markdown](http://daringfireball.net/projects/markdown/syntax) with a table extension. You use `<!-- more -->` to designate the break between the teaser (the part of the article shown on the blog index and on tag pages) and the rest of the content. Example:
 
 ```markdown
 {

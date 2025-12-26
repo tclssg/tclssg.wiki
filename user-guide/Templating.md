@@ -21,7 +21,7 @@ Using this requires setting `macros` to `1` in `website.conf`.
     <% } %>
     </ul>
 
-## 2. `<%= expression >`
+## 2. `<%= expression %>`
 
 Inserts the value of an expression (including an expression consisting of just a single variable like `$city`) into the output.
 
@@ -31,7 +31,7 @@ Inserts the value of an expression (including an expression consisting of just a
 
 * `<%= 1 + 2 %>`
 
-## 3. `<%! command %>`.
+## 3. `<%! command %>`
 
 Inserts the return value of a single command into the output.
 

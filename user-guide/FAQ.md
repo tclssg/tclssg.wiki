@@ -23,7 +23,7 @@ Not yet.
 
 ## How do I generate a page with the ten latest blog posts?
 
-Your blog index will automatically contain the latest blog posts.  The exact number put on one HTML page of the blog index is customizable.
+Your blog index will automatically contain the latest blog posts. The exact number put on one HTML page of the blog index is customizable.
 
 ## How do I change the CSS on just some of the pages?
 
@@ -49,7 +49,7 @@ Use the [[page setting|page settings]] `{navbar brand}`.
 
 ## How do I customize the look of Tclssg?
 
-See [[Using a custom Bootstrap theme]].  You can also add one-off custom CSS (see the custom CSS question above).
+See [[Using a custom Bootstrap theme]]. You can also add one-off custom CSS (see the custom CSS question above).
 
 ## Tclssg takes a long time to build my website. What do I do?
 

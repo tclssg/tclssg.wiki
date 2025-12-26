@@ -3,21 +3,21 @@ The layout of the input directory is as follows:
 ```none
 .
 ├── blog <-- Blog posts go here.
-│   ├── index.md
-│   └── tags
-│       └── tag.md
+│   ├── index.md
+│   └── tags
+│       └── tag.md
 ├── data <-- Data files (JSON, CSV, etc.) that your page macros can use
-│            to, e.g., generate tables.
+│            to generate tables, for example.
 ├── index.md <-- Website index page.
-├── output <-- What that you deploy to your web server.
-├── plugins <-- Tcl code for the custom build plugins.
+├── output <-- What you deploy to your web server.
+├── plugins <-- Tcl code for custom build plugins.
 ├── presets <-- Canned page settings.
-│   ├── blog
-│   └── default
+│   ├── blog
+│   └── default
 ├── static <-- Files copied verbatim to the output directory.
-│   ├── images <-- The default location for image files.
-│   └── vendor
-│       └── bootstrap <-- A vendored copy of Bootstrap.
+│   ├── images <-- The default location for image files.
+│   └── vendor
+│       └── bootstrap <-- A vendored copy of Bootstrap.
 ├── templates <-- The website's custom layout templates (HTML + Tcl).
 └── website.conf <-- The configuration file.
 ```

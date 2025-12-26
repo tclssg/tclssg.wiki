@@ -149,4 +149,4 @@ writing output file example/output/blog/tags/test/page/3/index.html
                     example/output/blog/tags/test/rss.xml
 ```
 
-(If you specify an FTP password in the config the password is automatically replaced with "***" in Tclssg's log output.)
+(If you specify an FTP password in the config, the password is automatically replaced with "***" in Tclssg's log output.)
